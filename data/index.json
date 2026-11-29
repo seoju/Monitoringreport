@@ -1,6 +1,22 @@
 {
- "updated": "2026-11-27T04:57:22+00:00",
+ "updated": "2026-11-29T21:52:37+00:00",
  "days": [
+  {
+   "date": "2026-11-30",
+   "count": 3,
+   "stars": {
+    "3": 0,
+    "2": 0,
+    "1": 3
+   },
+   "top3": [
+    "20261130-01",
+    "20261130-02",
+    "20261130-03"
+   ],
+   "note": "주말 포함 72시간 동안 경쟁사의 관심 품목(인젝터·HPP·ECU·TCU·센서·ICCU·OBC·LDC·인버터) 신규 수주·신제품·투자·구조조정 발표는 확인되지 않아 시장·정책 3건만 게재. 제외: PHINIA의 FMP Group(호주·태국·말레이시아 Bendix 브레이크 애프터마켓) 약 $160mil. 인수(11/25 발표로 기간 밖, 브레이크 애프터마켓으로 관심 품목 무관), Bosch Ltd.(인도) 주식분할·무상증자 기준일 12/23 확정(11/27, 주식 관련 공시), Bosch Abstatt Vehicle Motion 750명 감원 재보도(최초 보도 11/5, 기간 밖·제동 사업), Hyundai Mobis 유럽·북미 약 1조 원 제동·조향부품 수주 후속 기사(11/25 발표, 기존 제외 건과 동일), 현대차 북미 하이브리드 판매 비중 50%·유럽 EV 42만 대 목표(글로벌이코노믹 11/29, Auto Motor und Sport 인용 재보도로 신규 공식 발표 확인 안 됨), Hyundai·Kia ICCU 보증 15년 연장 기사(최초 발표 '26.4월, 기간 밖), ZF·Space Cargo Unlimited 우주 분야 협력(11/13, 기간 밖·관심 품목 무관), Astemo의 Honda 연결 자회사 편입(10/1 완료, 기간 밖), PHINIA·Sensata·Hyundai Mobis 주가·애널리스트·지분 매매 기사(제외 대상), Mahle 자율주차·무선충전 결합(electrive 11/27, 모니터링 대상 외), 현대차 광저우모터쇼 콘셉트카 공개(완성차 신차 단독).",
+   "pdf": "reports/2026-11-30.pdf"
+  },
   {
    "date": "2026-11-27",
    "count": 2,
@@ -185,6 +201,48 @@
   }
  ],
  "items": [
+  {
+   "id": "20261130-01",
+   "date": "2026-11-30",
+   "category": "시장·기타",
+   "company": "일본 부품업계",
+   "product": "글로벌 부품사 순위",
+   "event_type": "시장·정책",
+   "importance": 1,
+   "title": "日 부품사 글로벌 점유율 19%로 하락",
+   "one_line": "상위 30개 부품사 매출 중 일본 비중 29%→19%, 일본 기업 10곳→5곳…CATL 3위 진입",
+   "source_name": "뉴스핌",
+   "source_url": "https://www.newspim.com/news/view/20261127000218",
+   "published": "2026-11-27"
+  },
+  {
+   "id": "20261130-02",
+   "date": "2026-11-30",
+   "category": "시장·기타",
+   "company": "국내 시장",
+   "product": "HEV·EV",
+   "event_type": "시장·정책",
+   "importance": 1,
+   "title": "국내 전동화차 등록 80만 대 돌파, HEV는 감소",
+   "one_line": "1~10월 전동화차 80만7,829대(+19.4%), EV +74.9%·HEV -2.2%…수입 EV 비중 44.4%",
+   "source_name": "재경일보",
+   "source_url": "https://news.jkn.co.kr/post/1130492",
+   "published": "2026-11-29"
+  },
+  {
+   "id": "20261130-03",
+   "date": "2026-11-30",
+   "category": "시장·기타",
+   "company": "한국 정부",
+   "product": "EV",
+   "event_type": "시장·정책",
+   "importance": 1,
+   "title": "정부, 국산 전기차 생산세액공제 내주 발표 전망",
+   "one_line": "국내 생산 EV 1대당 250만~400만 원 세액공제 검토…11/27 회의 취소로 발표 연기",
+   "source_name": "뉴스핌",
+   "source_url": "https://newspim.com/news/view/20261127000511",
+   "published": "2026-11-28"
+  },
   {
    "id": "20261127-01",
    "date": "2026-11-27",
