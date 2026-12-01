@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-01T11:43:58+00:00",
+ "updated": "2026-12-01T21:59:46+00:00",
  "days": [
+  {
+   "date": "2026-12-02",
+   "count": 2,
+   "stars": {
+    "3": 0,
+    "2": 0,
+    "1": 2
+   },
+   "top3": [
+    "20261202-01",
+    "20261202-02"
+   ],
+   "note": "수집 기간 내 경쟁사의 관심 품목(인젝터·HPP·ECU·TCU·센서·ICCU·OBC·LDC·인버터) 신규 수주·신제품·투자·구조조정 발표는 확인되지 않아 기술·시장 2건만 게재. 제외: Bosch 독일 Mobility 사업 별도 자회사 이관(10/23 발표, 기간 밖), BorgWarner 800V 고전압 인버터 수주(10/29 발표, 기간 밖), Schaeffler 유럽 3,460명 감축(11/3 발표, 기간 밖), Astemo의 Honda 연결 자회사 편입(10/1 완료, 기간 밖), Ford 쾰른 공장 2028년 차량 생산 종료(12/1, 완성차 공장 단독·관심 품목 무관), 현대차·기아 11월 글로벌 판매(아시아경제 12/1, 하이브리드 수치 없음 — 미국 판매 건으로 갈음), 11월 수출입동향 자동차 수출 전년 대비 2.8% 감소(12/1, 중고차 감소 영향·차종별 수치는 원문 접속 불가로 미확인), 국산 전기차 생산세액공제 후속 보도(12/1, 12/1 게시한 11/30 조세소위 통과 건과 동일 사안), 아주경제 하이브리드 확대 분석 기사(12/1, 기존 통계 종합으로 신규 발표 아님), onsemi·Toyota Industries 전동 컴프레서 협력(Gasgoo 12/1, 관심 품목 무관), Electrify America 800kW 충전기 계획·Daimler Truck e-모터 기술 라이선스 개방(electrive 12/1, 충전 인프라·상용차), Denso North America Foundation 적십자 기부(홍보성), BorgWarner 배당락(주가 기사).",
+   "pdf": "reports/2026-12-02.pdf"
+  },
   {
    "date": "2026-12-01",
    "count": 1,
@@ -215,6 +230,34 @@
   }
  ],
  "items": [
+  {
+   "id": "20261202-01",
+   "date": "2026-12-02",
+   "category": "전력변환",
+   "company": "현대차그룹",
+   "product": "충전 제어(차량-충전기 통신)",
+   "event_type": "기술발표",
+   "importance": 1,
+   "title": "현대차그룹, EV 충전 개시시간 2초대 단축 기술 확산",
+   "one_line": "채비·SK시그넷·이브이시스와 MOU, 인증 후 충전 시작 20~30초→2초대로 단축",
+   "source_name": "이투데이",
+   "source_url": "https://www.etoday.co.kr/news/view/2655032",
+   "published": "2026-12-01"
+  },
+  {
+   "id": "20261202-02",
+   "date": "2026-12-02",
+   "category": "시장·기타",
+   "company": "현대차·기아",
+   "product": "HEV",
+   "event_type": "시장·정책",
+   "importance": 1,
+   "title": "기아 美 11월 판매 사상 최대, 하이브리드 56%↑",
+   "one_line": "기아 美 11월 72,727대(+1%)·하이브리드 +56%, 현대차는 66,226대(-11%)",
+   "source_name": "Kia America (PR Newswire)",
+   "source_url": "https://www.prnewswire.com/news-releases/kia-america-achieves-record-november-and-year-to-date-sales-302953751.html",
+   "published": "2026-12-01"
+  },
   {
    "id": "20261201-01",
    "date": "2026-12-01",
