@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T06:55:00+09:00",
+  "window": "2026-12-02 07:00 ~ 2026-12-03 07:00 (KST)",
+  "searched": "Tier 1 전체(10개사, 영·국문, Denso·Astemo 일문·Bosch·Schaeffler 독문 보조), 공통 키워드 5종(영·국문) — 목요일로 Tier 2·3 정기 검색 제외. MarkLines 12/2 일자별 목록, Bosch·Schaeffler 공식 뉴스룸, PR Newswire·Business Wire, 국내 매체 보조 검색",
+  "top3": ["20261203-01", "20261203-02"],
+  "note": "수집 기간 내 경쟁사의 관심 품목(인젝터·HPP·ECU·TCU·센서·ICCU·OBC·LDC·인버터) 신규 수주·신제품·투자·구조조정 발표는 확인되지 않아 정책·실적 2건만 게재. 제외: onsemi의 Nidec Mobility 하이브리드용 DC-DC 컨버터 SiC JFET 디자인윈(11/30 발표로 기간 밖, 모니터링 대상 외), BorgWarner 브라질 Piracicaba 공장 LFP 배터리 시스템 생산(MarkLines 12/2, 배터리로 관심 품목 무관), EU PHEV 유틸리티 팩터 유예 후속 보도(MarkLines 12/2, 11/28 발표로 기존 제외 건과 동일), 日 완성차 8사 10월 글로벌 생산 3개월 연속 감소(MarkLines 12/2, 완성차 생산 통계), 전기차 생산세액공제 수출 물량 제외 분석(뉴스핌 12/2, 01번 정책 후속 분석으로 통합), Simply Wall St 인용 기아 전동화 비중·싼타페 EREV 분석(글로벌이코노믹 12/3, 신규 공식 발표 아님), 현대차·기아 ICCU 무상수리 13만6000대(지피코리아, '23.7월 기사로 기간 밖), Schaeffler 가솔린차용 NOx 센서 양산(10/28 발표, 기간 밖), Schaeffler 유럽 3,460명 감축(11/3 발표, 기간 밖), Bosch 독일 Mobility 사업 자회사 이관(10/23 발표, 기간 밖), 현대모비스 주가 하락·BorgWarner 임원 자사주 매각(주가 기사), Denso North America Foundation 적십자 기부(12/2 재보도, 홍보성·기존 제외 건), 삼양컴텍·현대로템 K2 전차 공급계약(방산, 관심 품목 무관).",
+  "items": [
+    {
+      "id": "20261203-01",
+      "category": "시장·기타",
+      "company": "한국 정부",
+      "product": "전기차·핵심부품",
+      "event_type": "시장·정책",
+      "importance": 2,
+      "importance_reason": "전기차 핵심부품까지 생산세액공제 대상에 포함되고 부품사 미래차 전환 지원 예산이 제시돼, 국내 전력변환 부품 생산 여건에 영향 가능",
+      "title": "정부, 전기차 산업 경쟁력 강화방안 발표",
+      "one_line": "완성차·핵심부품 생산세액공제, 배터리 리스 2,000대 실증, 부품사 전환 4,448억 원 지원",
+      "content": "정부가 12/2 비상경제장관회의에서 관계부처 합동으로 '전기차 산업 경쟁력 강화방안'을 발표하고 완성차·핵심부품 국내 생산세액공제, 배터리 리스제 실증, 부품기업 미래차 전환 지원 등을 제시",
+      "background": "국산 승용 전기차의 국내 점유율이 '22년 69.0%에서 '26년 1~10월 49.0%로 하락했고, 세계 점유율도 최근 5년간 약 3.0%p 하락",
+      "points": [
+        "목표: '30년 국내 신차 생산량의 절반인 전기차 200만 대 생산",
+        { "text": "생산세액공제: 전기차 완성차와 핵심부품을 생산·판매 실적에 연동해 공제", "sub": ["지원 품목·공제단가는 이달 출범하는 범부처 '국내생산세액공제 시행준비 TF'에서 검토, 내년 1월 조세특례제한법 시행령 개정 예정", "국내 생산·국내 판매분 대상으로 수출 물량은 제외(11/30 국회 상임위 통과 개정안 기준)"] },
+        "배터리 리스제: 내년 1월부터 2년간 국산 전기차 2,000대 대상 실증특례 — 배터리가 차량 가격의 약 40%를 차지해 초기 구매 부담 약 40% 경감 기대(국토교통부)",
+        "구매보조금: 내년 상반기까지 개편안 마련, 공급망 기여도·재생에너지 생산량 등 반영",
+        "부품기업 미래차 전환 지원: 내년 R&D·인프라 구축 4,448억 원, 권역별 전담 데스크·제조공정 AI 전환 지원, 미래 모빌리티 정책금융 연말까지 10조 원 이상(당초 목표 8조 3,000억 원에서 상향)"
+      ],
+      "implication": "핵심부품 생산세액공제의 지원 품목에 인버터·OBC·ICCU 등 전력변환 부품이 포함되는지가 국내 생산 원가 경쟁력에 직결되므로, TF 논의 과정에서 대상 품목·공제단가 동향 점검 필요. 부품사 전환 지원 사업(4,448억 원) 활용 가능성도 검토 필요.",
+      "check_needed": "핵심부품의 구체적 품목·공제율(단가)은 미정. 하이브리드차 적용 여부는 확인한 기사에 언급 없음. 4,448억 원 부품기업 지원 항목은 연합뉴스 계열 기사에만 기재.",
+      "source": {
+        "name": "강원도민일보(연합뉴스)",
+        "url": "https://www.kado.net/news/articleView.html?idxno=2088648",
+        "published": "2026-12-02",
+        "original_title": "국산 전기차·핵심부품 생산세액공제…배터리 리스제로 구매 부담 낮춘다"
+      },
+      "extra_links": [
+        { "name": "서울경제", "url": "https://www.sedaily.com/article/20121948" },
+        { "name": "파이낸셜뉴스", "url": "https://www.fnnews.com/news/202612021834572914" },
+        { "name": "뉴스핌(수출 제외 분석)", "url": "https://www.newspim.com/news/view/20261202000477" }
+      ]
+    },
+    {
+      "id": "20261203-02",
+      "category": "전력변환",
+      "company": "BorgWarner",
+      "product": "파워모듈·인버터·전력변환",
+      "event_type": "실적",
+      "importance": 1,
+      "importance_reason": "'26년 가이던스 재확인과 전력변환 R&D 추가 투자 언급, 자동차 수요 둔화 전망 제시",
+      "title": "BorgWarner, '26년 가이던스 재확인·전력변환 R&D 확대",
+      "one_line": "UBS 콘퍼런스서 매출 $14.15bil. 가이던스 유지, 전력변환·ESS R&D $10~15mil. 추가",
+      "content": "BorgWarner CFO가 12/2 UBS Global Industrials and Transportation Conference에서 '26년 가이던스를 재확인하고, 자동차 수요 둔화 속 전력변환·데이터센터 등 산업용 사업 확대 방향을 제시",
+      "points": [
+        "'26년 가이던스 유지: 매출 $14.15bil., 마진 10bp 개선, 잉여현금흐름 $1bil. 이상, EPS 7% 성장",
+        "자동차 핵심 사업은 아직 시장 대비 역성장(negative outgrowth) 구간이며 '27년 소폭 플러스 전환 후 '28~'29년 확대 전망, 중국 전망은 범위 하단으로 소폭 하향",
+        "최근 7개 분기 신규 수주 57건, 누적 파워모듈 출하 1억 개",
+        "전력변환·에너지저장 R&D에 $10~15mil. 추가 투입, 마이크로그리드 인버터 샘플 고객 7곳(기존 4곳)으로 확대, 전압 범위를 800V에서 400~1,500V로 확장",
+        "유럽 하이브리드 쿼터 시행은 '27년 실적에 의미 있는 영향이 없을 것으로 언급, 승용 eProducts 사업의 50% 이상이 중국 발생"
+      ],
+      "implication": "BorgWarner가 파워모듈·인버터 역량을 데이터센터·에너지 분야로 확장하는 반면 자동차 전동화 성장은 '27년 이후로 지연 전망. 전력변환 부품 시장의 경쟁 강도와 수요 회복 시점 판단 시 참고.",
+      "check_needed": "출처가 콘퍼런스 발언을 정리한 Investing.com 요약 기사로, 회사 공식 자료(발표 슬라이드·전문)로 수치 추가 확인 필요.",
+      "source": {
+        "name": "Investing.com",
+        "url": "https://ph.investing.com/news/stock-market-news/borgwarner-at-ubs-conference-auto-softness-meets-industrial-growth-93CH-2731307",
+        "published": "2026-12-02",
+        "original_title": "BorgWarner at UBS conference: auto softness meets industrial growth"
+      },
+      "extra_links": [
+        { "name": "Investing.com 한국어판", "url": "https://kr.investing.com/news/transcripts/article-93CH-2196829" }
+      ]
+    }
+  ]
+}
