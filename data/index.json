@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-01T21:59:46+00:00",
+ "updated": "2026-12-02T21:54:31+00:00",
  "days": [
+  {
+   "date": "2026-12-03",
+   "count": 2,
+   "stars": {
+    "3": 0,
+    "2": 1,
+    "1": 1
+   },
+   "top3": [
+    "20261203-01",
+    "20261203-02"
+   ],
+   "note": "수집 기간 내 경쟁사의 관심 품목(인젝터·HPP·ECU·TCU·센서·ICCU·OBC·LDC·인버터) 신규 수주·신제품·투자·구조조정 발표는 확인되지 않아 정책·실적 2건만 게재. 제외: onsemi의 Nidec Mobility 하이브리드용 DC-DC 컨버터 SiC JFET 디자인윈(11/30 발표로 기간 밖, 모니터링 대상 외), BorgWarner 브라질 Piracicaba 공장 LFP 배터리 시스템 생산(MarkLines 12/2, 배터리로 관심 품목 무관), EU PHEV 유틸리티 팩터 유예 후속 보도(MarkLines 12/2, 11/28 발표로 기존 제외 건과 동일), 日 완성차 8사 10월 글로벌 생산 3개월 연속 감소(MarkLines 12/2, 완성차 생산 통계), 전기차 생산세액공제 수출 물량 제외 분석(뉴스핌 12/2, 01번 정책 후속 분석으로 통합), Simply Wall St 인용 기아 전동화 비중·싼타페 EREV 분석(글로벌이코노믹 12/3, 신규 공식 발표 아님), 현대차·기아 ICCU 무상수리 13만6000대(지피코리아, '23.7월 기사로 기간 밖), Schaeffler 가솔린차용 NOx 센서 양산(10/28 발표, 기간 밖), Schaeffler 유럽 3,460명 감축(11/3 발표, 기간 밖), Bosch 독일 Mobility 사업 자회사 이관(10/23 발표, 기간 밖), 현대모비스 주가 하락·BorgWarner 임원 자사주 매각(주가 기사), Denso North America Foundation 적십자 기부(12/2 재보도, 홍보성·기존 제외 건), 삼양컴텍·현대로템 K2 전차 공급계약(방산, 관심 품목 무관).",
+   "pdf": "reports/2026-12-03.pdf"
+  },
   {
    "date": "2026-12-02",
    "count": 2,
@@ -230,6 +245,34 @@
   }
  ],
  "items": [
+  {
+   "id": "20261203-01",
+   "date": "2026-12-03",
+   "category": "시장·기타",
+   "company": "한국 정부",
+   "product": "전기차·핵심부품",
+   "event_type": "시장·정책",
+   "importance": 2,
+   "title": "정부, 전기차 산업 경쟁력 강화방안 발표",
+   "one_line": "완성차·핵심부품 생산세액공제, 배터리 리스 2,000대 실증, 부품사 전환 4,448억 원 지원",
+   "source_name": "강원도민일보(연합뉴스)",
+   "source_url": "https://www.kado.net/news/articleView.html?idxno=2088648",
+   "published": "2026-12-02"
+  },
+  {
+   "id": "20261203-02",
+   "date": "2026-12-03",
+   "category": "전력변환",
+   "company": "BorgWarner",
+   "product": "파워모듈·인버터·전력변환",
+   "event_type": "실적",
+   "importance": 1,
+   "title": "BorgWarner, '26년 가이던스 재확인·전력변환 R&D 확대",
+   "one_line": "UBS 콘퍼런스서 매출 $14.15bil. 가이던스 유지, 전력변환·ESS R&D $10~15mil. 추가",
+   "source_name": "Investing.com",
+   "source_url": "https://ph.investing.com/news/stock-market-news/borgwarner-at-ubs-conference-auto-softness-meets-industrial-growth-93CH-2731307",
+   "published": "2026-12-02"
+  },
   {
    "id": "20261202-01",
    "date": "2026-12-02",
